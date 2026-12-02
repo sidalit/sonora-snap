@@ -85,7 +85,6 @@ parts:
       install -Dm644 "$CRAFT_PROJECT_DIR/snap/gui/sonora.png" \
         "$CRAFT_PART_INSTALL/usr/share/icons/hicolor/256x256/apps/sonora.png"
       install -Dm644 COPYING "$CRAFT_PART_INSTALL/usr/share/doc/sonora/COPYING"
-      install -Dm644 THIRD-PARTY.md "$CRAFT_PART_INSTALL/usr/share/doc/sonora/THIRD-PARTY.md"
       install -Dm644 assets/fonts/LICENSE.txt "$CRAFT_PART_INSTALL/usr/share/doc/sonora/LICENSE.Inter"
       install -Dm644 assets/icons/LICENSE "$CRAFT_PART_INSTALL/usr/share/doc/sonora/icons/LICENSE"
       for license in assets/icons/*/LICENSE; do
