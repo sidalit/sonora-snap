@@ -32,7 +32,8 @@ apps:
   sonora:
     command: bin/sonora-launch
     extensions: [gnome]
-    slots: [mpris]
+    slots:
+      - mpris
     plugs:
       - audio-playback
       - browser-support
